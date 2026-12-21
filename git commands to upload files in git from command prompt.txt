@@ -1,4 +1,19 @@
-heeee heeee heeee heeeeeeeeeeeeee ........ ......... .......... .........
+Proper Procedure to add files in git
+
+--> first make repo in git and name it..
+--> create a folder in pc, and save your doc or anything into this file.
+--> at the top where it is written one drive click on that and click on backspace(due to this there will be no character) and then type command prompt
+--> after typing cmd enter
+--> then start with git init
+--> then git status
+--> then git add .
+-->then git status after this it may show you a new file on that folder
+--> then type git commit -m 'you can put any thing inside this as it will for you'
+--> then branch -m main
+--> then remote add origin continue with https link
+--> then push -u origin main
+
+this steps will lead to insert files into you git..
 
 
 
