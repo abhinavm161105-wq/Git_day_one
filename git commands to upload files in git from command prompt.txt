@@ -102,3 +102,34 @@ git add
 git commit 
 git push 
 these three are the git code
+----------------------------------------------------------------------------------------------------------------------------------
+22/12
+
+
+===> If we wanted to take a file from others repo then..
+
+1. go to search option
+2. type the things you wanted in your git
+3. then do to option fork click it 
+then there will be an option as code beside fork click on it as copy the code which is in HTTPS
+4.copy the code 
+5. make a file and go to cmd
+6.type git clone ...paste link.....
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
