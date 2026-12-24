@@ -116,6 +116,49 @@ then there will be an option as code beside fork click on it as copy the code wh
 5. make a file and go to cmd
 6.type git clone ...paste link.....
 
+===============================================================================================================================
+
+23/12
+=====> next thing is git pull
+
+suppose for example we have 3 people reo,leo,zeo
+reo-> do html work
+leo-> do css work
+zeo-> do javascript work
+reo has created a new repo known as 'project' and now he has done his html work and push it into GitHub on the other side leo is doing css
+work and after doing css work he will be going to push his work in repo but he will get error its because he does not have a local file of the changes which has done by reo so leo will change the command and type git pull so this will allow the changed files to come into his local file and now he can transfer his new css file into repo by git push this is how git push work
+
+git pull help the user to get the changed files into his local system..
+
+=================================================================================================================================
+======> now next thing is 'git collab'
+
+doing git pull and push everytime is very hectic, to overcome this we have collab in which we have a option settings->collborators
+verify email->username-> request will be send to person -> then the other person should accept the request.. then it is collab
+
+==================================================================================================================================
+GIT BRANCH
+===============>
+
+git branch newbname -> it will create the new branch
+git checkout newbname -> it is used to switch between the branches
+git checkout -b newbname -> it will create and switch 
+git merge newbname -> it will merge the branches
+git branch -d newbname -> it will delete branches
+
+
+git branch is used to create a whole new branch 
+
+for example we have leo,reo,zeo working in Microsoft and want to create a new webpage for Christmas leo create html,reo create css,zeo create javascript , as they not want to inturpt in original code for web page they will create a branch with same copy of code by
+'git branch "branch name"', then git checkout "branch name " will changes the branch name from one branch to another branch
+also if you want directly to create a branch and directly want to switch to branch with single code you can you git checkout -b "branchname"  and when they will feel that they are okay with code and ready they will merge the branch so that there different file come to a single branch which is "main" .. they use git merge "new branch name " and then if they want to delete this branches they can delete it by git branch -d "branch name "..
+
+
+
+
+
+
+
 
 
 
