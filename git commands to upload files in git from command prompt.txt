@@ -8,7 +8,7 @@ Proper Procedure to add files in git
 --> then git status
 --> then git add .
 -->then git status after this it may show you a new file on that folder
---> then type git commit -m 'you can put any thing inside this as it will for you'
+--> then type git commit -m 'you can put any thing inside this as it will for you' file name.py
 --> then branch -m main
 --> then remote add origin continue with https link
 --> then push -u origin main
@@ -24,7 +24,7 @@ git status ---> It will tell you the present status..
 git add . ---> IT will add the all the files into the staging area
 git status ---> tracked
 
-git commit -m 'msg' --->it will create the unique Id and also it passes the message
+git commit -m 'msg' --->it will create the unique Id and also it passes the message filename.py
 
 git branch -m main ---> it will change the branch name..
 
